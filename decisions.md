@@ -1,14 +1,19 @@
 # Decisions: Assignment 5
 
-Name:
-Roll:
-Repository URL:
+Name:Dhanapoti Roy
+Roll:1510
+Repository URL:https://github.com/Dhanapoti-Roy/Design-a-safe-tool-for-your-client.git
 
 ## My card
 
-```
-paste the output of: python -m scenario <your roll>
-```
+Roll 1510
+  Client:          faculty_agent
+                   An agent used by teachers. It may publish a new notice. It must never delete one. Runs over stdio.
+  Constraint:      never_break
+                   A caller written for the starter server must keep working after every change you make.
+  Token budget:    400 tokens per tool result
+  Rate limit:      20 calls per minute (HTTP only)
+  Personal notice: IIT-2026-210  (your server must be able to find it)
 
 ## Decisions (one page at most)
 
